@@ -6,7 +6,8 @@
 ## 여행 목록
 | 시기 | 여행 | 상태 |
 |---|---|---|
-| 2026-12 | [안면도·태안 2박 3일](https://github.com/gyuber/travel-with-kids/issues/1) | 준비 중 |
+| 2026-12 | [안면도·태안 2박 3일 (오션더힐)](https://github.com/gyuber/travel-with-kids/issues/1) | 준비 중 |
+| 2026-06 | [아빠들 캠핑 2박 3일](https://github.com/gyuber/travel-with-kids/issues/2) | 다녀옴 |
 
 ## 사진
 애들 사진은 public repo에 올리지 않아요. 여행마다 공유앨범(카톡 앨범, 구글 포토 등)을 만들고 그 링크만 이슈의 "📸 사진" 칸에 적어요.
